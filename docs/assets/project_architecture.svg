@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" fill="none">
+  <style>
+    .title { font: 700 28px Georgia, serif; fill: #111827; }
+    .section { font: 700 20px Georgia, serif; fill: #111827; }
+    .label { font: 600 16px Georgia, serif; fill: #111827; }
+    .small { font: 500 14px Georgia, serif; fill: #374151; }
+    .lane { fill: #fffdf8; stroke: #d6d3d1; stroke-width: 2; rx: 20; }
+    .node { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.8; rx: 14; }
+    .arrow { stroke: #2563eb; stroke-width: 2.5; fill: none; marker-end: url(#arrow); }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb" />
+    </marker>
+  </defs>
+  <text x="40" y="42" class="title">DriftGuard-GALA: Repository Architecture</text>
+
+  <rect x="40" y="70" width="250" height="610" class="lane"/>
+  <text x="60" y="105" class="section">Data Layer</text>
+  <rect x="60" y="130" width="210" height="92" class="node"/>
+  <text x="78" y="162" class="label">aya_collection_language_split</text>
+  <text x="78" y="186" class="small">stream simulation source</text>
+  <rect x="60" y="250" width="210" height="92" class="node"/>
+  <text x="78" y="282" class="label">aya_dataset</text>
+  <text x="78" y="306" class="small">retrieval exemplar source</text>
+  <rect x="60" y="370" width="210" height="92" class="node"/>
+  <text x="78" y="402" class="label">aya_evaluation_suite</text>
+  <text x="78" y="426" class="small">frozen and adaptive scoring</text>
+
+  <rect x="330" y="70" width="250" height="610" class="lane"/>
+  <text x="350" y="105" class="section">Streaming Layer</text>
+  <rect x="350" y="130" width="210" height="80" class="node"/>
+  <text x="370" y="162" class="label">streaming/replay.py</text>
+  <text x="370" y="184" class="small">traffic generation</text>
+  <rect x="350" y="235" width="210" height="80" class="node"/>
+  <text x="370" y="267" class="label">streaming/features.py</text>
+  <text x="370" y="289" class="small">window features</text>
+  <rect x="350" y="340" width="210" height="80" class="node"/>
+  <text x="370" y="372" class="label">streaming/psi.py</text>
+  <text x="370" y="394" class="small">PSI drift calculation</text>
+  <rect x="350" y="445" width="210" height="80" class="node"/>
+  <text x="370" y="477" class="label">streaming/pipeline.py</text>
+  <text x="370" y="499" class="small">trigger policy</text>
+
+  <rect x="620" y="70" width="250" height="610" class="lane"/>
+  <text x="640" y="105" class="section">Model Layer</text>
+  <rect x="640" y="130" width="210" height="80" class="node"/>
+  <text x="660" y="162" class="label">model/loader.py</text>
+  <text x="660" y="184" class="small">Qwen2.5 4-bit runtime</text>
+  <rect x="640" y="235" width="210" height="80" class="node"/>
+  <text x="660" y="267" class="label">model/features.py</text>
+  <text x="660" y="289" class="small">real drift features</text>
+  <rect x="640" y="340" width="210" height="80" class="node"/>
+  <text x="660" y="372" class="label">model/adapt.py</text>
+  <text x="660" y="394" class="small">GALA layer plan</text>
+  <rect x="640" y="445" width="210" height="80" class="node"/>
+  <text x="660" y="477" class="label">model/gala_runtime.py</text>
+  <text x="660" y="499" class="small">selective LoRA updates</text>
+  <rect x="640" y="550" width="210" height="80" class="node"/>
+  <text x="660" y="582" class="label">model/generate.py</text>
+  <text x="660" y="604" class="small">prompt-time generation</text>
+
+  <rect x="910" y="70" width="250" height="610" class="lane"/>
+  <text x="930" y="105" class="section">Experiment Layer</text>
+  <rect x="930" y="130" width="210" height="92" class="node"/>
+  <text x="950" y="162" class="label">run_experiment_suite.py</text>
+  <text x="950" y="186" class="small">weight-update ablations</text>
+  <rect x="930" y="250" width="210" height="92" class="node"/>
+  <text x="950" y="282" class="label">run_context_adaptation_eval.py</text>
+  <text x="950" y="306" class="small">retrieval adaptation</text>
+  <rect x="930" y="370" width="210" height="92" class="node"/>
+  <text x="950" y="402" class="label">generate_job_report.py</text>
+  <text x="950" y="426" class="small">RESULTS.md and summaries</text>
+  <rect x="930" y="490" width="210" height="92" class="node"/>
+  <text x="950" y="522" class="label">generate_result_charts.py</text>
+  <text x="950" y="546" class="small">SVG charts and website assets</text>
+
+  <path d="M270 176 H350" class="arrow"/>
+  <path d="M270 416 C300 416, 300 485, 350 485" class="arrow"/>
+  <path d="M560 170 H640" class="arrow"/>
+  <path d="M560 380 H640" class="arrow"/>
+  <path d="M850 485 H930" class="arrow"/>
+  <path d="M850 590 C890 590, 890 296, 930 296" class="arrow"/>
+</svg>

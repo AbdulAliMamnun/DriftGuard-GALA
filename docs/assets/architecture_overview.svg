@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none">
+  <style>
+    .title { font: 700 28px Georgia, serif; fill: #111827; }
+    .label { font: 600 16px Georgia, serif; fill: #111827; }
+    .small { font: 500 14px Georgia, serif; fill: #374151; }
+    .box { fill: #fffdf8; stroke: #d6d3d1; stroke-width: 2; rx: 18; }
+    .blue { fill: #eef4ff; stroke: #93c5fd; }
+    .green { fill: #ecfdf5; stroke: #86efac; }
+    .amber { fill: #fffbeb; stroke: #fcd34d; }
+    .arrow { stroke: #2563eb; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb" />
+    </marker>
+  </defs>
+  <text x="40" y="42" class="title">DriftGuard-GALA: System Flow</text>
+  <rect x="40" y="90" width="200" height="92" class="box blue"/>
+  <text x="64" y="126" class="label">Incoming multilingual</text>
+  <text x="64" y="150" class="label">traffic and prompts</text>
+  <text x="64" y="172" class="small">English baseline then Hindi/Yoruba shift</text>
+
+  <rect x="280" y="90" width="200" height="92" class="box blue"/>
+  <text x="314" y="126" class="label">Feature extraction</text>
+  <text x="314" y="150" class="small">token counts, confidence,</text>
+  <text x="314" y="170" class="small">embedding projections</text>
+
+  <rect x="520" y="90" width="190" height="92" class="box amber"/>
+  <text x="560" y="126" class="label">PSI drift scoring</text>
+  <text x="560" y="150" class="small">windowed detection</text>
+  <text x="560" y="170" class="small">trigger on severe shift</text>
+
+  <rect x="760" y="50" width="180" height="84" class="box green"/>
+  <text x="790" y="86" class="label">Weight adaptation</text>
+  <text x="790" y="110" class="small">Selective LoRA / GALA</text>
+
+  <rect x="760" y="160" width="180" height="84" class="box green"/>
+  <text x="790" y="196" class="label">Prompt adaptation</text>
+  <text x="790" y="220" class="small">Selective retrieval</text>
+
+  <rect x="980" y="104" width="180" height="92" class="box blue"/>
+  <text x="1010" y="140" class="label">Evaluation + report</text>
+  <text x="1010" y="164" class="small">JSON, charts, website,</text>
+  <text x="1010" y="184" class="small">README results</text>
+
+  <path d="M240 136 H280" class="arrow"/>
+  <path d="M480 136 H520" class="arrow"/>
+  <path d="M710 136 H735 V92 H760" class="arrow"/>
+  <path d="M710 136 H735 V202 H760" class="arrow"/>
+  <path d="M940 92 H960 V136 H980" class="arrow"/>
+  <path d="M940 202 H960 V160 H980" class="arrow"/>
+</svg>

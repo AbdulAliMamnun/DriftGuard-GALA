@@ -32,69 +32,11 @@ pip install -r requirements.txt
 
 ## Architecture At A Glance
 
-```mermaid
-flowchart LR
-    A[Incoming multilingual traffic] --> B[Feature extraction]
-    B --> C[PSI drift scoring]
-    C -->|No severe shift| D[Serve baseline model]
-    C -->|Severe shift| E[Adaptive strategy selection]
-    E --> F1[Weight adaptation branch<br/>Selective LoRA / GALA]
-    E --> F2[Prompt adaptation branch<br/>Selective retrieval exemplars]
-    F1 --> G[Evaluate target recovery<br/>and source retention]
-    F2 --> G
-    G --> H[Write JSON, report, charts, demo page]
-```
+![Architecture overview](docs/assets/architecture_overview.svg)
 
 ## Project Architecture
 
-```mermaid
-flowchart TD
-    subgraph DataLayer[Data Layer]
-        D1[CohereLabs aya_collection_language_split]
-        D2[CohereLabs aya_dataset]
-        D3[CohereLabs aya_evaluation_suite]
-    end
-
-    subgraph StreamingLayer[Streaming Layer]
-        S1[streaming/replay.py]
-        S2[streaming/features.py]
-        S3[streaming/psi.py]
-        S4[streaming/pipeline.py]
-    end
-
-    subgraph ModelLayer[Model Layer]
-        M1[model/loader.py<br/>Qwen2.5 4-bit runtime]
-        M2[model/features.py<br/>real drift features]
-        M3[model/adapt.py<br/>GALA layer plan]
-        M4[model/gala_runtime.py<br/>selective LoRA updates]
-        M5[model/generate.py<br/>prompt-time generation]
-    end
-
-    subgraph ExperimentLayer[Experiment Layer]
-        E1[scripts/run_experiment_suite.py<br/>weight-update ablations]
-        E2[scripts/run_context_adaptation_eval.py<br/>retrieval adaptation]
-        E3[scripts/generate_job_report.py]
-        E4[scripts/generate_result_charts.py]
-    end
-
-    D1 --> S1
-    D2 --> E2
-    D3 --> E1
-    D3 --> E2
-    S1 --> S2
-    S2 --> S3
-    S3 --> S4
-    S4 --> M3
-    M1 --> M2
-    M3 --> M4
-    M1 --> M5
-    M4 --> E1
-    M5 --> E2
-    E1 --> E3
-    E2 --> E3
-    E1 --> E4
-    E2 --> E4
-```
+![Project architecture](docs/assets/project_architecture.svg)
 
 ## What This Project Demonstrates
 
