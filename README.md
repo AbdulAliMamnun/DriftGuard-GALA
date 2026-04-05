@@ -38,12 +38,9 @@ flowchart LR
     B --> C[PSI drift scoring]
     C -->|No severe shift| D[Serve baseline model]
     C -->|Severe shift| E[Adaptive strategy selection]
-    E --> F1[Weight adaptation branch
-Selective LoRA / GALA]
-    E --> F2[Prompt adaptation branch
-Selective retrieval exemplars]
-    F1 --> G[Evaluate target recovery
-and source retention]
+    E --> F1[Weight adaptation branch<br/>Selective LoRA / GALA]
+    E --> F2[Prompt adaptation branch<br/>Selective retrieval exemplars]
+    F1 --> G[Evaluate target recovery<br/>and source retention]
     F2 --> G
     G --> H[Write JSON, report, charts, demo page]
 ```
@@ -52,37 +49,30 @@ and source retention]
 
 ```mermaid
 flowchart TD
-    subgraph Data Layer
+    subgraph DataLayer[Data Layer]
         D1[CohereLabs aya_collection_language_split]
         D2[CohereLabs aya_dataset]
         D3[CohereLabs aya_evaluation_suite]
     end
 
-    subgraph Streaming Layer
+    subgraph StreamingLayer[Streaming Layer]
         S1[streaming/replay.py]
         S2[streaming/features.py]
         S3[streaming/psi.py]
         S4[streaming/pipeline.py]
     end
 
-    subgraph Model Layer
-        M1[model/loader.py
-Qwen2.5 4-bit runtime]
-        M2[model/features.py
-real drift features]
-        M3[model/adapt.py
-GALA layer plan]
-        M4[model/gala_runtime.py
-selective LoRA updates]
-        M5[model/generate.py
-prompt-time generation]
+    subgraph ModelLayer[Model Layer]
+        M1[model/loader.py<br/>Qwen2.5 4-bit runtime]
+        M2[model/features.py<br/>real drift features]
+        M3[model/adapt.py<br/>GALA layer plan]
+        M4[model/gala_runtime.py<br/>selective LoRA updates]
+        M5[model/generate.py<br/>prompt-time generation]
     end
 
-    subgraph Experiment Layer
-        E1[scripts/run_experiment_suite.py
-weight-update ablations]
-        E2[scripts/run_context_adaptation_eval.py
-retrieval adaptation]
+    subgraph ExperimentLayer[Experiment Layer]
+        E1[scripts/run_experiment_suite.py<br/>weight-update ablations]
+        E2[scripts/run_context_adaptation_eval.py<br/>retrieval adaptation]
         E3[scripts/generate_job_report.py]
         E4[scripts/generate_result_charts.py]
     end
@@ -225,16 +215,6 @@ PYTHONPATH=/workspace/DriftGuard-GALA python /workspace/DriftGuard-GALA/scripts/
 PYTHONPATH=/workspace/DriftGuard-GALA python /workspace/DriftGuard-GALA/scripts/generate_job_report.py
 PYTHONPATH=/workspace/DriftGuard-GALA python /workspace/DriftGuard-GALA/scripts/generate_result_charts.py
 ```
-
-## Presentation Tips
-
-If you are showing this in an interview or application review, use this order:
-
-1. the architecture diagram
-2. the headline result table
-3. the SVG charts
-4. the explanation that selective retrieval beat weight updates in this setting
-5. the ablation table proving that conclusion came from comparison, not guesswork
 
 ## Next Improvements
 
