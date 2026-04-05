@@ -1,0 +1,76 @@
+project:
+  name: DriftGuard-GALA
+  benchmark: aya_multilingual_shift
+  model_name: Qwen/Qwen2.5-7B-Instruct
+  quantization: 4bit
+
+data:
+  dataset_path: /workspace/DriftGuard-GALA/data/aya_multilingual_shift.jsonl
+  replay_repeats: 12
+  stream_source:
+    path: CohereLabs/aya_collection_language_split
+    split: train
+    streaming: true
+    languages:
+      - en
+      - yo
+      - hi
+  quality_source:
+    path: CohereLabs/aya_dataset
+    split: train
+    streaming: false
+    languages:
+      - eng
+      - yor
+      - hin
+  eval_source:
+    path: CohereLabs/aya_evaluation_suite
+    split: test
+    streaming: false
+    languages:
+      - eng
+      - yor
+      - hin
+
+stream:
+  baseline_window_count: 5
+  active_window_size: 8
+  severe_windows_required: 3
+  cooldown_windows: 2
+
+drift:
+  psi_warning: 0.10
+  psi_severe: 0.25
+  features:
+    - token_length
+    - language
+    - embedding_projection
+    - confidence
+
+adaptation:
+  strategy: lora_gala
+  target_modules:
+    - q_proj
+    - k_proj
+    - v_proj
+    - o_proj
+  lora_rank: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  max_layers_to_update: 6
+  learning_rate: 0.0001
+  steps_per_event: 10
+
+runtime:
+  torch_dtype: bfloat16
+  device_map: auto
+  trust_remote_code: true
+  use_lora: true
+  gradient_checkpointing: true
+
+evaluation:
+  metrics:
+    - exact_match
+    - source_retention
+    - latency_ms
+    - vram_mb

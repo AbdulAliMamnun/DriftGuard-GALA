@@ -1,0 +1,1111 @@
+{
+  "baseline": {
+    "overall_exact_match": 0.0,
+    "overall_token_f1": 0.227,
+    "overall_latency_ms": 3939.9,
+    "by_language": [
+      {
+        "language": "en",
+        "example_count": 2,
+        "exact_match": 0.0,
+        "token_f1": 0.3608,
+        "latency_ms": 4080.19
+      },
+      {
+        "language": "hi",
+        "example_count": 2,
+        "exact_match": 0.0,
+        "token_f1": 0.2947,
+        "latency_ms": 3892.95
+      },
+      {
+        "language": "yo",
+        "example_count": 2,
+        "exact_match": 0.0,
+        "token_f1": 0.0254,
+        "latency_ms": 3846.55
+      }
+    ]
+  },
+  "best_method": {
+    "name": "selective_retrieval_adaptive",
+    "family": "adaptive_prompting",
+    "description": "Use target-language in-context exemplars only on shifted languages while keeping English on the frozen baseline path.",
+    "adaptive": {
+      "overall_exact_match": 0.0,
+      "overall_token_f1": 0.257,
+      "overall_latency_ms": 4045.8,
+      "by_language": [
+        {
+          "language": "en",
+          "example_count": 2,
+          "exact_match": 0.0,
+          "token_f1": 0.3608,
+          "latency_ms": 4080.19
+        },
+        {
+          "language": "hi",
+          "example_count": 2,
+          "exact_match": 0.0,
+          "token_f1": 0.3223,
+          "latency_ms": 4040.3
+        },
+        {
+          "language": "yo",
+          "example_count": 2,
+          "exact_match": 0.0,
+          "token_f1": 0.0879,
+          "latency_ms": 4016.91
+        }
+      ]
+    },
+    "delta": {
+      "overall_token_f1": 0.03,
+      "hi_token_f1": 0.0276,
+      "yo_token_f1": 0.0625,
+      "en_token_f1": 0.0
+    }
+  },
+  "retrieval_family": {
+    "baseline": {
+      "overall_exact_match": 0.0,
+      "overall_token_f1": 0.227,
+      "overall_latency_ms": 3939.9,
+      "by_language": [
+        {
+          "language": "en",
+          "example_count": 2,
+          "exact_match": 0.0,
+          "token_f1": 0.3608,
+          "latency_ms": 4080.19
+        },
+        {
+          "language": "hi",
+          "example_count": 2,
+          "exact_match": 0.0,
+          "token_f1": 0.2947,
+          "latency_ms": 3892.95
+        },
+        {
+          "language": "yo",
+          "example_count": 2,
+          "exact_match": 0.0,
+          "token_f1": 0.0254,
+          "latency_ms": 3846.55
+        }
+      ]
+    },
+    "retrieval_adaptive": {
+      "overall_exact_match": 0.0,
+      "overall_token_f1": 0.2059,
+      "overall_latency_ms": 4038.64,
+      "by_language": [
+        {
+          "language": "en",
+          "example_count": 2,
+          "exact_match": 0.0,
+          "token_f1": 0.2075,
+          "latency_ms": 4058.71
+        },
+        {
+          "language": "hi",
+          "example_count": 2,
+          "exact_match": 0.0,
+          "token_f1": 0.3223,
+          "latency_ms": 4040.3
+        },
+        {
+          "language": "yo",
+          "example_count": 2,
+          "exact_match": 0.0,
+          "token_f1": 0.0879,
+          "latency_ms": 4016.91
+        }
+      ]
+    },
+    "selective_retrieval_adaptive": {
+      "overall_exact_match": 0.0,
+      "overall_token_f1": 0.257,
+      "overall_latency_ms": 4045.8,
+      "by_language": [
+        {
+          "language": "en",
+          "example_count": 2,
+          "exact_match": 0.0,
+          "token_f1": 0.3608,
+          "latency_ms": 4080.19
+        },
+        {
+          "language": "hi",
+          "example_count": 2,
+          "exact_match": 0.0,
+          "token_f1": 0.3223,
+          "latency_ms": 4040.3
+        },
+        {
+          "language": "yo",
+          "example_count": 2,
+          "exact_match": 0.0,
+          "token_f1": 0.0879,
+          "latency_ms": 4016.91
+        }
+      ]
+    }
+  },
+  "weight_update_suite": {
+    "baseline": {
+      "overall_exact_match": 0.0,
+      "overall_token_f1": 0.227,
+      "overall_latency_ms": 4339.57,
+      "by_language": [
+        {
+          "language": "en",
+          "example_count": 2,
+          "exact_match": 0.0,
+          "token_f1": 0.3608,
+          "latency_ms": 4479.84
+        },
+        {
+          "language": "hi",
+          "example_count": 2,
+          "exact_match": 0.0,
+          "token_f1": 0.2947,
+          "latency_ms": 4275.54
+        },
+        {
+          "language": "yo",
+          "example_count": 2,
+          "exact_match": 0.0,
+          "token_f1": 0.0254,
+          "latency_ms": 4263.34
+        }
+      ]
+    },
+    "suite": {
+      "eval_examples_per_language": 2,
+      "languages": [
+        "en",
+        "hi",
+        "yo"
+      ],
+      "methods": [
+        "target_only_gala",
+        "replay_regularized_gala",
+        "warmup_target_gala",
+        "warmup_replay_broad_gala"
+      ],
+      "best_by_language": {
+        "hi": {
+          "method": "target_only_gala",
+          "target_delta": -0.2947,
+          "overall_delta": -0.1979
+        },
+        "yo": {
+          "method": "target_only_gala",
+          "target_delta": -0.0043,
+          "overall_delta": -0.1979
+        }
+      }
+    },
+    "experiments": [
+      {
+        "target_language": "hi",
+        "method": "target_only_gala",
+        "description": "Selective LoRA adaptation using only shifted-language replay examples.",
+        "config": {
+          "target_modules": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "o_proj"
+          ],
+          "lora_rank": 16,
+          "lora_alpha": 32,
+          "steps_per_event": 4,
+          "warmup_steps": 0,
+          "learning_rate": 1e-05,
+          "max_layers_to_update": 2,
+          "source_replay_ratio": 0.0,
+          "source_validation_weight": 0.0,
+          "select_all_layers": false
+        },
+        "adaptation_plan": {
+          "strategy": "lora_gala",
+          "selected_layers": [
+            {
+              "layer_name": "layers.22",
+              "alignment": 1.0
+            },
+            {
+              "layer_name": "layers.26",
+              "alignment": 1.0
+            }
+          ],
+          "updated_parameter_count": 720896,
+          "training_loss": [
+            2.2215,
+            2.6117,
+            1.6166,
+            2.0802
+          ],
+          "validation_loss": [
+            1.787,
+            1.7872,
+            1.7881,
+            1.788
+          ],
+          "source_validation_loss": [
+            3.2317,
+            3.2298,
+            3.2298,
+            3.2266
+          ],
+          "best_validation_loss": 1.787,
+          "best_source_validation_loss": 3.2317,
+          "best_combined_validation_loss": 1.787,
+          "best_step": 0,
+          "skipped_steps": 0
+        },
+        "adaptive": {
+          "overall_exact_match": 0.0,
+          "overall_token_f1": 0.0291,
+          "overall_latency_ms": 4214.47,
+          "by_language": [
+            {
+              "language": "en",
+              "example_count": 2,
+              "exact_match": 0.0,
+              "token_f1": 0.0661,
+              "latency_ms": 4265.87
+            },
+            {
+              "language": "hi",
+              "example_count": 2,
+              "exact_match": 0.0,
+              "token_f1": 0.0,
+              "latency_ms": 4135.49
+            },
+            {
+              "language": "yo",
+              "example_count": 2,
+              "exact_match": 0.0,
+              "token_f1": 0.0211,
+              "latency_ms": 4242.06
+            }
+          ]
+        },
+        "delta": {
+          "overall_exact_match": 0.0,
+          "overall_token_f1": -0.1979,
+          "hi_token_f1": -0.2947
+        },
+        "score": {
+          "target_delta": -0.2947,
+          "overall_delta": -0.1979
+        },
+        "selected_for_demo": true
+      },
+      {
+        "target_language": "hi",
+        "method": "replay_regularized_gala",
+        "description": "Selective LoRA adaptation with English replay mixed into online updates.",
+        "config": {
+          "target_modules": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "o_proj"
+          ],
+          "lora_rank": 16,
+          "lora_alpha": 32,
+          "steps_per_event": 6,
+          "warmup_steps": 0,
+          "learning_rate": 8e-06,
+          "max_layers_to_update": 3,
+          "source_replay_ratio": 0.4,
+          "source_validation_weight": 0.35,
+          "select_all_layers": false
+        },
+        "adaptation_plan": {
+          "strategy": "lora_gala",
+          "selected_layers": [
+            {
+              "layer_name": "layers.8",
+              "alignment": 1.0
+            },
+            {
+              "layer_name": "layers.11",
+              "alignment": 1.0
+            },
+            {
+              "layer_name": "layers.14",
+              "alignment": 1.0
+            }
+          ],
+          "updated_parameter_count": 1081344,
+          "training_loss": [
+            2.2215,
+            1.5577,
+            2.6091,
+            1.616,
+            2.1644,
+            2.0818
+          ],
+          "validation_loss": [
+            1.7871,
+            1.7873,
+            1.7852,
+            1.7873,
+            1.7862,
+            1.7863
+          ],
+          "source_validation_loss": [
+            3.2316,
+            3.2257,
+            3.2261,
+            3.2301,
+            3.2253,
+            3.2263
+          ],
+          "best_validation_loss": 1.7852,
+          "best_source_validation_loss": 3.2261,
+          "best_combined_validation_loss": 2.9143,
+          "best_step": 2,
+          "skipped_steps": 0
+        },
+        "adaptive": {
+          "overall_exact_match": 0.0,
+          "overall_token_f1": 0.0291,
+          "overall_latency_ms": 4135.37,
+          "by_language": [
+            {
+              "language": "en",
+              "example_count": 2,
+              "exact_match": 0.0,
+              "token_f1": 0.0661,
+              "latency_ms": 4223.52
+            },
+            {
+              "language": "hi",
+              "example_count": 2,
+              "exact_match": 0.0,
+              "token_f1": 0.0,
+              "latency_ms": 4058.37
+            },
+            {
+              "language": "yo",
+              "example_count": 2,
+              "exact_match": 0.0,
+              "token_f1": 0.0211,
+              "latency_ms": 4124.22
+            }
+          ]
+        },
+        "delta": {
+          "overall_exact_match": 0.0,
+          "overall_token_f1": -0.1979,
+          "hi_token_f1": -0.2947
+        },
+        "score": {
+          "target_delta": -0.2947,
+          "overall_delta": -0.1979
+        },
+        "selected_for_demo": false
+      },
+      {
+        "target_language": "hi",
+        "method": "warmup_target_gala",
+        "description": "Aya quality-data warmup on the target language before selective online adaptation.",
+        "config": {
+          "target_modules": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "o_proj"
+          ],
+          "lora_rank": 16,
+          "lora_alpha": 32,
+          "steps_per_event": 6,
+          "warmup_steps": 8,
+          "learning_rate": 1.2e-05,
+          "max_layers_to_update": 3,
+          "source_replay_ratio": 0.25,
+          "source_validation_weight": 0.3,
+          "select_all_layers": false
+        },
+        "adaptation_plan": {
+          "strategy": "lora_gala",
+          "selected_layers": [
+            {
+              "layer_name": "layers.5",
+              "alignment": 1.0
+            },
+            {
+              "layer_name": "layers.11",
+              "alignment": 1.0
+            },
+            {
+              "layer_name": "layers.15",
+              "alignment": 1.0
+            }
+          ],
+          "updated_parameter_count": 1081344,
+          "training_loss": [
+            0.72,
+            1.2124,
+            1.5483,
+            0.5684,
+            0.3555,
+            2.1546,
+            1.7889,
+            0.9147,
+            2.216,
+            1.5443,
+            2.6173,
+            1.6188,
+            2.1497,
+            2.0818
+          ],
+          "validation_loss": [
+            1.7842,
+            1.7844,
+            1.7864,
+            1.7846,
+            1.7834,
+            1.7861
+          ],
+          "source_validation_loss": [
+            3.2239,
+            3.2279,
+            3.225,
+            3.2215,
+            3.2171,
+            3.2314
+          ],
+          "best_validation_loss": 1.7834,
+          "best_source_validation_loss": 3.2171,
+          "best_combined_validation_loss": 2.7485,
+          "best_step": 4,
+          "skipped_steps": 0
+        },
+        "adaptive": {
+          "overall_exact_match": 0.0,
+          "overall_token_f1": 0.0291,
+          "overall_latency_ms": 4306.47,
+          "by_language": [
+            {
+              "language": "en",
+              "example_count": 2,
+              "exact_match": 0.0,
+              "token_f1": 0.0661,
+              "latency_ms": 4337.63
+            },
+            {
+              "language": "hi",
+              "example_count": 2,
+              "exact_match": 0.0,
+              "token_f1": 0.0,
+              "latency_ms": 4268.78
+            },
+            {
+              "language": "yo",
+              "example_count": 2,
+              "exact_match": 0.0,
+              "token_f1": 0.0211,
+              "latency_ms": 4312.98
+            }
+          ]
+        },
+        "delta": {
+          "overall_exact_match": 0.0,
+          "overall_token_f1": -0.1979,
+          "hi_token_f1": -0.2947
+        },
+        "score": {
+          "target_delta": -0.2947,
+          "overall_delta": -0.1979
+        },
+        "selected_for_demo": false
+      },
+      {
+        "target_language": "hi",
+        "method": "warmup_replay_broad_gala",
+        "description": "Target-language warmup, English replay retention, and broader attention+MLP LoRA coverage.",
+        "config": {
+          "target_modules": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "o_proj",
+            "gate_proj",
+            "up_proj",
+            "down_proj"
+          ],
+          "lora_rank": 32,
+          "lora_alpha": 64,
+          "steps_per_event": 8,
+          "warmup_steps": 10,
+          "learning_rate": 7e-06,
+          "max_layers_to_update": 4,
+          "source_replay_ratio": 0.5,
+          "source_validation_weight": 0.4,
+          "select_all_layers": false
+        },
+        "adaptation_plan": {
+          "strategy": "lora_gala",
+          "selected_layers": [
+            {
+              "layer_name": "layers.9",
+              "alignment": 1.0
+            },
+            {
+              "layer_name": "layers.11",
+              "alignment": 1.0
+            },
+            {
+              "layer_name": "layers.14",
+              "alignment": 1.0
+            },
+            {
+              "layer_name": "layers.21",
+              "alignment": 1.0
+            }
+          ],
+          "updated_parameter_count": 11534336,
+          "training_loss": [
+            0.72,
+            1.4648,
+            2.0362,
+            1.2025,
+            0.5662,
+            1.4614,
+            3.2031,
+            0.3583,
+            1.7824,
+            1.716,
+            2.218,
+            1.4077,
+            1.974,
+            2.6072,
+            1.6158,
+            1.4399,
+            3.1593,
+            2.0714
+          ],
+          "validation_loss": [
+            1.7858,
+            1.7862,
+            1.7883,
+            1.7885,
+            1.7861,
+            1.7852,
+            1.7885,
+            1.7849
+          ],
+          "source_validation_loss": [
+            3.2058,
+            3.2008,
+            3.1997,
+            3.1921,
+            3.189,
+            3.191,
+            3.1826,
+            3.1856
+          ],
+          "best_validation_loss": 1.7849,
+          "best_source_validation_loss": 3.1856,
+          "best_combined_validation_loss": 3.0591,
+          "best_step": 7,
+          "skipped_steps": 0
+        },
+        "adaptive": {
+          "overall_exact_match": 0.0,
+          "overall_token_f1": 0.0291,
+          "overall_latency_ms": 4875.52,
+          "by_language": [
+            {
+              "language": "en",
+              "example_count": 2,
+              "exact_match": 0.0,
+              "token_f1": 0.0661,
+              "latency_ms": 4920.73
+            },
+            {
+              "language": "hi",
+              "example_count": 2,
+              "exact_match": 0.0,
+              "token_f1": 0.0,
+              "latency_ms": 4814.97
+            },
+            {
+              "language": "yo",
+              "example_count": 2,
+              "exact_match": 0.0,
+              "token_f1": 0.0211,
+              "latency_ms": 4890.85
+            }
+          ]
+        },
+        "delta": {
+          "overall_exact_match": 0.0,
+          "overall_token_f1": -0.1979,
+          "hi_token_f1": -0.2947
+        },
+        "score": {
+          "target_delta": -0.2947,
+          "overall_delta": -0.1979
+        },
+        "selected_for_demo": false
+      },
+      {
+        "target_language": "yo",
+        "method": "target_only_gala",
+        "description": "Selective LoRA adaptation using only shifted-language replay examples.",
+        "config": {
+          "target_modules": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "o_proj"
+          ],
+          "lora_rank": 16,
+          "lora_alpha": 32,
+          "steps_per_event": 4,
+          "warmup_steps": 0,
+          "learning_rate": 1e-05,
+          "max_layers_to_update": 2,
+          "source_replay_ratio": 0.0,
+          "source_validation_weight": 0.0,
+          "select_all_layers": false
+        },
+        "adaptation_plan": {
+          "strategy": "lora_gala",
+          "selected_layers": [
+            {
+              "layer_name": "layers.5",
+              "alignment": 1.0
+            },
+            {
+              "layer_name": "layers.8",
+              "alignment": 1.0
+            }
+          ],
+          "updated_parameter_count": 720896,
+          "training_loss": [
+            4.2007,
+            4.1507,
+            3.1971,
+            2.6616
+          ],
+          "validation_loss": [
+            4.4351,
+            4.431,
+            4.4298,
+            4.4294
+          ],
+          "source_validation_loss": [
+            3.2296,
+            3.2354,
+            3.2292,
+            3.2279
+          ],
+          "best_validation_loss": 4.4294,
+          "best_source_validation_loss": 3.2279,
+          "best_combined_validation_loss": 4.4294,
+          "best_step": 3,
+          "skipped_steps": 0
+        },
+        "adaptive": {
+          "overall_exact_match": 0.0,
+          "overall_token_f1": 0.0291,
+          "overall_latency_ms": 4203.29,
+          "by_language": [
+            {
+              "language": "en",
+              "example_count": 2,
+              "exact_match": 0.0,
+              "token_f1": 0.0661,
+              "latency_ms": 4284.62
+            },
+            {
+              "language": "hi",
+              "example_count": 2,
+              "exact_match": 0.0,
+              "token_f1": 0.0,
+              "latency_ms": 4144.56
+            },
+            {
+              "language": "yo",
+              "example_count": 2,
+              "exact_match": 0.0,
+              "token_f1": 0.0211,
+              "latency_ms": 4180.7
+            }
+          ]
+        },
+        "delta": {
+          "overall_exact_match": 0.0,
+          "overall_token_f1": -0.1979,
+          "yo_token_f1": -0.0043
+        },
+        "score": {
+          "target_delta": -0.0043,
+          "overall_delta": -0.1979
+        },
+        "selected_for_demo": true
+      },
+      {
+        "target_language": "yo",
+        "method": "replay_regularized_gala",
+        "description": "Selective LoRA adaptation with English replay mixed into online updates.",
+        "config": {
+          "target_modules": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "o_proj"
+          ],
+          "lora_rank": 16,
+          "lora_alpha": 32,
+          "steps_per_event": 6,
+          "warmup_steps": 0,
+          "learning_rate": 8e-06,
+          "max_layers_to_update": 3,
+          "source_replay_ratio": 0.4,
+          "source_validation_weight": 0.35,
+          "select_all_layers": false
+        },
+        "adaptation_plan": {
+          "strategy": "lora_gala",
+          "selected_layers": [
+            {
+              "layer_name": "layers.8",
+              "alignment": 1.0
+            },
+            {
+              "layer_name": "layers.11",
+              "alignment": 1.0
+            },
+            {
+              "layer_name": "layers.15",
+              "alignment": 1.0
+            }
+          ],
+          "updated_parameter_count": 1081344,
+          "training_loss": [
+            4.2007,
+            1.5617,
+            4.1571,
+            3.2027,
+            2.1613,
+            2.6553
+          ],
+          "validation_loss": [
+            4.43,
+            4.4257,
+            4.4249,
+            4.4263,
+            4.4262,
+            4.4248
+          ],
+          "source_validation_loss": [
+            3.2273,
+            3.2261,
+            3.2304,
+            3.2301,
+            3.2282,
+            3.2331
+          ],
+          "best_validation_loss": 4.4257,
+          "best_source_validation_loss": 3.2261,
+          "best_combined_validation_loss": 5.5548,
+          "best_step": 1,
+          "skipped_steps": 0
+        },
+        "adaptive": {
+          "overall_exact_match": 0.0,
+          "overall_token_f1": 0.0291,
+          "overall_latency_ms": 4220.2,
+          "by_language": [
+            {
+              "language": "en",
+              "example_count": 2,
+              "exact_match": 0.0,
+              "token_f1": 0.0661,
+              "latency_ms": 4245.46
+            },
+            {
+              "language": "hi",
+              "example_count": 2,
+              "exact_match": 0.0,
+              "token_f1": 0.0,
+              "latency_ms": 4194.02
+            },
+            {
+              "language": "yo",
+              "example_count": 2,
+              "exact_match": 0.0,
+              "token_f1": 0.0211,
+              "latency_ms": 4221.12
+            }
+          ]
+        },
+        "delta": {
+          "overall_exact_match": 0.0,
+          "overall_token_f1": -0.1979,
+          "yo_token_f1": -0.0043
+        },
+        "score": {
+          "target_delta": -0.0043,
+          "overall_delta": -0.1979
+        },
+        "selected_for_demo": false
+      },
+      {
+        "target_language": "yo",
+        "method": "warmup_target_gala",
+        "description": "Aya quality-data warmup on the target language before selective online adaptation.",
+        "config": {
+          "target_modules": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "o_proj"
+          ],
+          "lora_rank": 16,
+          "lora_alpha": 32,
+          "steps_per_event": 6,
+          "warmup_steps": 8,
+          "learning_rate": 1.2e-05,
+          "max_layers_to_update": 3,
+          "source_replay_ratio": 0.25,
+          "source_validation_weight": 0.3,
+          "select_all_layers": false
+        },
+        "adaptation_plan": {
+          "strategy": "lora_gala",
+          "selected_layers": [
+            {
+              "layer_name": "layers.11",
+              "alignment": 1.0
+            },
+            {
+              "layer_name": "layers.13",
+              "alignment": 1.0
+            },
+            {
+              "layer_name": "layers.27",
+              "alignment": 1.0
+            }
+          ],
+          "updated_parameter_count": 1081344,
+          "training_loss": [
+            5.9979,
+            4.7342,
+            1.551,
+            5.0555,
+            3.7596,
+            2.1633,
+            2.9116,
+            4.9487,
+            4.1912,
+            1.5448,
+            4.158,
+            3.1985,
+            2.1555,
+            2.6515
+          ],
+          "validation_loss": [
+            4.4239,
+            4.4255,
+            4.4268,
+            4.4254,
+            4.4234,
+            4.4226
+          ],
+          "source_validation_loss": [
+            3.2231,
+            3.2243,
+            3.2276,
+            3.2223,
+            3.2265,
+            3.2282
+          ],
+          "best_validation_loss": 4.4239,
+          "best_source_validation_loss": 3.2231,
+          "best_combined_validation_loss": 5.3909,
+          "best_step": 0,
+          "skipped_steps": 0
+        },
+        "adaptive": {
+          "overall_exact_match": 0.0,
+          "overall_token_f1": 0.0291,
+          "overall_latency_ms": 4216.91,
+          "by_language": [
+            {
+              "language": "en",
+              "example_count": 2,
+              "exact_match": 0.0,
+              "token_f1": 0.0661,
+              "latency_ms": 4245.03
+            },
+            {
+              "language": "hi",
+              "example_count": 2,
+              "exact_match": 0.0,
+              "token_f1": 0.0,
+              "latency_ms": 4209.47
+            },
+            {
+              "language": "yo",
+              "example_count": 2,
+              "exact_match": 0.0,
+              "token_f1": 0.0211,
+              "latency_ms": 4196.22
+            }
+          ]
+        },
+        "delta": {
+          "overall_exact_match": 0.0,
+          "overall_token_f1": -0.1979,
+          "yo_token_f1": -0.0043
+        },
+        "score": {
+          "target_delta": -0.0043,
+          "overall_delta": -0.1979
+        },
+        "selected_for_demo": false
+      },
+      {
+        "target_language": "yo",
+        "method": "warmup_replay_broad_gala",
+        "description": "Target-language warmup, English replay retention, and broader attention+MLP LoRA coverage.",
+        "config": {
+          "target_modules": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "o_proj",
+            "gate_proj",
+            "up_proj",
+            "down_proj"
+          ],
+          "lora_rank": 32,
+          "lora_alpha": 64,
+          "steps_per_event": 8,
+          "warmup_steps": 10,
+          "learning_rate": 7e-06,
+          "max_layers_to_update": 4,
+          "source_replay_ratio": 0.5,
+          "source_validation_weight": 0.4,
+          "select_all_layers": false
+        },
+        "adaptation_plan": {
+          "strategy": "lora_gala",
+          "selected_layers": [
+            {
+              "layer_name": "layers.11",
+              "alignment": 1.0
+            },
+            {
+              "layer_name": "layers.15",
+              "alignment": 1.0
+            },
+            {
+              "layer_name": "layers.24",
+              "alignment": 1.0
+            },
+            {
+              "layer_name": "layers.25",
+              "alignment": 1.0
+            }
+          ],
+          "updated_parameter_count": 11534336,
+          "training_loss": [
+            5.9979,
+            1.4664,
+            2.0345,
+            4.7259,
+            5.0453,
+            1.4656,
+            3.2066,
+            3.7224,
+            2.9154,
+            1.7432,
+            4.1865,
+            1.4131,
+            1.9903,
+            4.1508,
+            3.1879,
+            1.445,
+            3.1715,
+            2.6542
+          ],
+          "validation_loss": [
+            4.4191,
+            4.4134,
+            4.4146,
+            4.4124,
+            4.4078,
+            4.4022,
+            4.4061,
+            4.402
+          ],
+          "source_validation_loss": [
+            3.2183,
+            3.2129,
+            3.2069,
+            3.2009,
+            3.2031,
+            3.2005,
+            3.2,
+            3.1949
+          ],
+          "best_validation_loss": 4.402,
+          "best_source_validation_loss": 3.1949,
+          "best_combined_validation_loss": 5.68,
+          "best_step": 7,
+          "skipped_steps": 0
+        },
+        "adaptive": {
+          "overall_exact_match": 0.0,
+          "overall_token_f1": 0.0291,
+          "overall_latency_ms": 4897.23,
+          "by_language": [
+            {
+              "language": "en",
+              "example_count": 2,
+              "exact_match": 0.0,
+              "token_f1": 0.0661,
+              "latency_ms": 4878.39
+            },
+            {
+              "language": "hi",
+              "example_count": 2,
+              "exact_match": 0.0,
+              "token_f1": 0.0,
+              "latency_ms": 4845.98
+            },
+            {
+              "language": "yo",
+              "example_count": 2,
+              "exact_match": 0.0,
+              "token_f1": 0.0211,
+              "latency_ms": 4967.34
+            }
+          ]
+        },
+        "delta": {
+          "overall_exact_match": 0.0,
+          "overall_token_f1": -0.1979,
+          "yo_token_f1": -0.0043
+        },
+        "score": {
+          "target_delta": -0.0043,
+          "overall_delta": -0.1979
+        },
+        "selected_for_demo": false
+      }
+    ]
+  }
+}

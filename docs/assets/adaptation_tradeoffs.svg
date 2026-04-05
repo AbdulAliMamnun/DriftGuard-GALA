@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="520" viewBox="0 0 980 520" role="img">
+<rect x="0" y="0" width="980" height="520" fill="#fffdf7"/>
+<rect x="24" y="24" width="932" height="472" rx="18" fill="#ffffff" stroke="#d1d5db"/>
+<text x="290" y="52" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#1f2937">Adaptive method comparison</text>
+<text x="290" y="78" font-family="Arial, sans-serif" font-size="15" fill="#6b7280">Weight updates are negative here; selective retrieval is the only consistently positive target-language method</text>
+<line x1="610.0" y1="90" x2="610.0" y2="470" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="335.71428571428567" y1="90" x2="335.71428571428567" y2="470" stroke="#e5e7eb" stroke-width="1"/>
+<text x="335.71428571428567" y="502" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#6b7280">-0.30</text>
+<line x1="472.85714285714283" y1="90" x2="472.85714285714283" y2="470" stroke="#e5e7eb" stroke-width="1"/>
+<text x="472.85714285714283" y="502" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#6b7280">-0.15</text>
+<line x1="610.0" y1="90" x2="610.0" y2="470" stroke="#e5e7eb" stroke-width="1"/>
+<text x="610.0" y="502" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#6b7280">+0.00</text>
+<line x1="747.1428571428571" y1="90" x2="747.1428571428571" y2="470" stroke="#e5e7eb" stroke-width="1"/>
+<text x="747.1428571428571" y="502" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#6b7280">+0.15</text>
+<line x1="884.2857142857143" y1="90" x2="884.2857142857143" y2="470" stroke="#e5e7eb" stroke-width="1"/>
+<text x="884.2857142857143" y="502" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#6b7280">+0.30</text>
+<text x="274" y="114.0" text-anchor="end" font-family="Arial, sans-serif" font-size="14" fill="#1f2937">hi:target_only_gala</text>
+<rect x="340.55999999999995" y="100.0" width="269.44000000000005" height="22" rx="8" fill="#dc2626"/>
+<text x="332.55999999999995" y="115.0" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#1f2937">-0.2947</text>
+<text x="274" y="152.0" text-anchor="end" font-family="Arial, sans-serif" font-size="14" fill="#1f2937">hi:replay_regularized_gala</text>
+<rect x="340.55999999999995" y="138.0" width="269.44000000000005" height="22" rx="8" fill="#dc2626"/>
+<text x="332.55999999999995" y="153.0" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#1f2937">-0.2947</text>
+<text x="274" y="190.0" text-anchor="end" font-family="Arial, sans-serif" font-size="14" fill="#1f2937">hi:warmup_target_gala</text>
+<rect x="340.55999999999995" y="176.0" width="269.44000000000005" height="22" rx="8" fill="#dc2626"/>
+<text x="332.55999999999995" y="191.0" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#1f2937">-0.2947</text>
+<text x="274" y="228.0" text-anchor="end" font-family="Arial, sans-serif" font-size="14" fill="#1f2937">hi:warmup_replay_broad_gala</text>
+<rect x="340.55999999999995" y="214.0" width="269.44000000000005" height="22" rx="8" fill="#dc2626"/>
+<text x="332.55999999999995" y="229.0" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#1f2937">-0.2947</text>
+<text x="274" y="266.0" text-anchor="end" font-family="Arial, sans-serif" font-size="14" fill="#1f2937">yo:target_only_gala</text>
+<rect x="606.0685714285714" y="252.0" width="3.931428571428572" height="22" rx="8" fill="#dc2626"/>
+<text x="598.0685714285714" y="267.0" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#1f2937">-0.0043</text>
+<text x="274" y="304.0" text-anchor="end" font-family="Arial, sans-serif" font-size="14" fill="#1f2937">yo:replay_regularized_gala</text>
+<rect x="606.0685714285714" y="290.0" width="3.931428571428572" height="22" rx="8" fill="#dc2626"/>
+<text x="598.0685714285714" y="305.0" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#1f2937">-0.0043</text>
+<text x="274" y="342.0" text-anchor="end" font-family="Arial, sans-serif" font-size="14" fill="#1f2937">yo:warmup_target_gala</text>
+<rect x="606.0685714285714" y="328.0" width="3.931428571428572" height="22" rx="8" fill="#dc2626"/>
+<text x="598.0685714285714" y="343.0" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#1f2937">-0.0043</text>
+<text x="274" y="380.0" text-anchor="end" font-family="Arial, sans-serif" font-size="14" fill="#1f2937">yo:warmup_replay_broad_gala</text>
+<rect x="606.0685714285714" y="366.0" width="3.931428571428572" height="22" rx="8" fill="#dc2626"/>
+<text x="598.0685714285714" y="381.0" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#1f2937">-0.0043</text>
+<text x="274" y="418.0" text-anchor="end" font-family="Arial, sans-serif" font-size="14" fill="#1f2937">hi:selective_retrieval</text>
+<rect x="610.0" y="404.0" width="25.234285714285715" height="22" rx="8" fill="#059669"/>
+<text x="643.2342857142858" y="419.0" text-anchor="start" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#1f2937">+0.0276</text>
+<text x="274" y="456.0" text-anchor="end" font-family="Arial, sans-serif" font-size="14" fill="#1f2937">yo:selective_retrieval</text>
+<rect x="610.0" y="442.0" width="57.142857142857146" height="22" rx="8" fill="#059669"/>
+<text x="675.1428571428571" y="457.0" text-anchor="start" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#1f2937">+0.0625</text>
+</svg>

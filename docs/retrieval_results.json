@@ -1,0 +1,86 @@
+{
+  "baseline": {
+    "overall_exact_match": 0.0,
+    "overall_token_f1": 0.227,
+    "overall_latency_ms": 3939.9,
+    "by_language": [
+      {
+        "language": "en",
+        "example_count": 2,
+        "exact_match": 0.0,
+        "token_f1": 0.3608,
+        "latency_ms": 4080.19
+      },
+      {
+        "language": "hi",
+        "example_count": 2,
+        "exact_match": 0.0,
+        "token_f1": 0.2947,
+        "latency_ms": 3892.95
+      },
+      {
+        "language": "yo",
+        "example_count": 2,
+        "exact_match": 0.0,
+        "token_f1": 0.0254,
+        "latency_ms": 3846.55
+      }
+    ]
+  },
+  "retrieval_adaptive": {
+    "overall_exact_match": 0.0,
+    "overall_token_f1": 0.2059,
+    "overall_latency_ms": 4038.64,
+    "by_language": [
+      {
+        "language": "en",
+        "example_count": 2,
+        "exact_match": 0.0,
+        "token_f1": 0.2075,
+        "latency_ms": 4058.71
+      },
+      {
+        "language": "hi",
+        "example_count": 2,
+        "exact_match": 0.0,
+        "token_f1": 0.3223,
+        "latency_ms": 4040.3
+      },
+      {
+        "language": "yo",
+        "example_count": 2,
+        "exact_match": 0.0,
+        "token_f1": 0.0879,
+        "latency_ms": 4016.91
+      }
+    ]
+  },
+  "selective_retrieval_adaptive": {
+    "overall_exact_match": 0.0,
+    "overall_token_f1": 0.257,
+    "overall_latency_ms": 4045.8,
+    "by_language": [
+      {
+        "language": "en",
+        "example_count": 2,
+        "exact_match": 0.0,
+        "token_f1": 0.3608,
+        "latency_ms": 4080.19
+      },
+      {
+        "language": "hi",
+        "example_count": 2,
+        "exact_match": 0.0,
+        "token_f1": 0.3223,
+        "latency_ms": 4040.3
+      },
+      {
+        "language": "yo",
+        "example_count": 2,
+        "exact_match": 0.0,
+        "token_f1": 0.0879,
+        "latency_ms": 4016.91
+      }
+    ]
+  }
+}
